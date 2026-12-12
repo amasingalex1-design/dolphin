@@ -1,6 +1,8 @@
 
     
-        <?xml version="1.0" encoding="utf-8"?>
+        
+    
+    <?xml version="1.0" encoding="utf-8"?>
 
 <!-- All lists for ListPreference keys/values are placed here -->
 <resources>
@@ -194,7 +196,6 @@
         <item>4</item>
         <item>5</item>
     </integer-array>
-
     <!-- Video backend selection -->
     <string-array name="videoBackendEntries">
         <item>@string/backend_opengl</item>
@@ -279,12 +280,12 @@
     </string-array>
     <integer-array name="internalResolutionValues">
         <item>1</item>
+        <item>7</item>
         <item>2</item>
         <item>3</item>
         <item>4</item>
         <item>5</item>
         <item>6</item>
-        <item>7</item>
     </integer-array>
 
     <!-- FSAA Preference -->
@@ -618,4 +619,152 @@
     </integer-array>
 
     <string-array name="convertBlockSizeWiaEntries">
-        <item>@string/block_size_
+        <item>@string/block_size_2_mib</item>
+    </string-array>
+    <integer-array name="convertBlockSizeWiaValues">
+        <item>2097152</item>
+    </integer-array>
+
+    <string-array name="convertBlockSizeRvzEntries">
+        <item>@string/block_size_32_kib</item>
+        <item>@string/block_size_64_kib</item>
+        <item>@string/block_size_128_kib</item>
+        <item>@string/block_size_256_kib</item>
+        <item>@string/block_size_512_kib</item>
+        <item>@string/block_size_1_mib</item>
+        <item>@string/block_size_2_mib</item>
+    </string-array>
+    <integer-array name="convertBlockSizeRvzValues">
+        <item>32768</item>
+        <item>65536</item>
+        <item>131072</item>
+        <item>262144</item>
+        <item>524288</item>
+        <item>1048576</item>
+        <item>2097152</item>
+    </integer-array>
+
+    <string-array name="convertCompressionGczEntries">
+        <item>@string/compression_deflate</item>
+    </string-array>
+    <integer-array name="convertCompressionGczValues">
+        <item>0</item>
+    </integer-array>
+
+    <string-array name="convertCompressionWiaEntries">
+        <item>@string/compression_none</item>
+        <item>@string/compression_purge</item>
+        <item>@string/compression_bzip2</item>
+        <item>@string/compression_lzma</item>
+        <item>@string/compression_lzma2</item>
+    </string-array>
+    <integer-array name="convertCompressionWiaValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </integer-array>
+
+    <string-array name="convertCompressionRvzEntries">
+        <item>@string/compression_none</item>
+        <item>@string/compression_bzip2</item>
+        <item>@string/compression_lzma</item>
+        <item>@string/compression_lzma2</item>
+        <item>@string/compression_zstandard</item>
+    </string-array>
+    <integer-array name="convertCompressionRvzValues">
+        <item>0</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+    </integer-array>
+
+    <string-array name="convertCompressionLevelEntries">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+    </string-array>
+    <integer-array name="convertCompressionLevelValues">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+    </integer-array>
+
+    <string-array name="convertCompressionLevelZstdEntries">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+    </string-array>
+    <integer-array name="convertCompressionLevelZstdValues">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+    </integer-array>
+
+    <string-array name="colorSpaceEntries">
+        <item>@string/ntscm_space</item>
+        <item>@string/ntscj_space</item>
+        <item>@string/pal_space</item>
+    </string-array>
+    <integer-array name="colorSpaceValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </integer-array>
+</resources>
+        
+        
+        
