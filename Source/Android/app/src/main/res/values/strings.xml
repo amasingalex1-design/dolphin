@@ -784,6 +784,7 @@ It can efficiently compress both junk data and encrypted Wii data.
 
     <!-- Internal Resolution Preference -->
     <string name="resolution_one_native">1x Native (640x528)</string>
+<string name="resolution_one_half_native">1.5x Native (960x792)</string>
     <string name="resolution_two_native">2x Native (1280x1056) for 720p</string>
     <string name="resolution_three_native">3x Native (1920x1584) for 1080p</string>
     <string name="resolution_four_native">4x Native (2560x2112)</string>
